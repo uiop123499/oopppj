@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <title>PUBGMOBILE</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-image: url('https://picsum.photos/1920/1080'); /* 示例透明背景图，可替换 */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: rgba(255, 255, 255, 0.7); /* 透明背景色 */
+            background-blend-mode: overlay; /* 混合模式，实现透明效果 */
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #1d4ed8;
+        }
+
+        button {
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col justify-center items-center">
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-3xl">
+        <div class="flex justify-center mb-6">
+            <!-- 这里使用示例图片作为 logo，你可以替换为实际的 logo 图片链接 -->
+            
+        </div>
+            <!-- 这里使用示例图片作为 logo，你可以替换为实际的 logo 图片链接 -->
+        <div class="flex items-center justify-center mb-6">
+            <!-- 修改了头像图片链接及大小 -->
+            <img src="https://pan.29o.cn/view.php/91c082cf40742838ea22c5ce3562b114.png" alt="头像" class="rounded-full mr-2 w-12 h-12">
+            <h1 class="text-2xl font-bold text-center text-blue-600">PUBGMOBILE</h1>
+        </div>
+        <form id="surveyForm">
+            <div class="mb-6">
+               
+            </div>
+            <div class="mb-6">
+               
+            </div>
+            <div class="mb-6">
+               
+            </div>
+            <div class="mb-6">
+                <label for="platforms" class="block text-gray-700 text-sm font-bold mb-2">选择许愿皮肤（不可多选）</label>
+                <div class="flex flex-col space-y-2">
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="淘宝" class="mr-2">
+                        星云妹控
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="京东" class="mr-2">
+                        龙吟妹控
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="拼多多" class="mr-2">
+                        苍穹MG3
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="抖音商城" class="mr-2">
+                        宝石×1
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="唯品会" class="mr-2">
+                        升级材料×7
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="platforms" value="其他" class="mr-2">
+                        请输入武器等级
+                        <input type="text" name="otherPlatform" class="ml-2 border border-gray-300 rounded px-2 py-1 w-1/2">
+                    </label>
+                </div>
+            </div>
+            <div class="mb-6">
+               
+                </div>
+            </div>
+            <div class="mb-6">
+               
+            </div>
+           
+                </div>
+            </div>
+           
+            </div>
+           
+            </div>
+            <div class="mb-6">
+                
+                </div>
+            </div>
+            <div class="mb-6">
+                <label for="suggestions" class="block text-gray-700 text-sm font-bold mb-2">请输入玩家游戏昵称</label>
+                <textarea name="suggestions" class="border border-gray-300 rounded px-2 py-1 w-full h-24"></textarea>
+            </div>
+           <a href="../shenhe1.php"><div class="bg-blue-600 text-white py-2 px-4 rounded-md w-full hover:bg-blue-700">提交申请</button>
+        </form>
+    </div>
+    <script>
+        const surveyForm = document.getElementById('surveyForm');
+        surveyForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            for (const [key, value] of formData.entries()) {
+                console.log(`${key}: ${value}`);
+            }
+            alert('问卷提交成功，感谢您的参与！');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
